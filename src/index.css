@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background: var(--canvas);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --ink: #1c302b;
+  --muted: #687d74;
+  --line: #dfe9e1;
+  --paper: #fffefa;
+  --canvas: #f3f7f2;
+  --teal: #287b66;
+  --teal-dark: #1d5e4d;
+  --mint: #e3f0e7;
+  --blue-soft: #e7eef5;
+  --accent: #d99f4b;
+  --accent-soft: #fbf0dc;
+  --focus: #e3ad5c;
+  --shadow: 28, 63, 49;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--canvas);
+  transition: background 180ms ease;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+button,
+a,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  color: var(--teal-dark);
+  background: var(--mint);
+}
